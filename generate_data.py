@@ -8,32 +8,16 @@ API_KEY = os.environ.get("GEMINI_API_KEY")
 if not API_KEY:
     raise ValueError("GEMINI_API_KEY environment variable is missing!")
 
-# उपलब्ध असलेले Gemini मॉडेल आपोआप शोधणे (404 एरर टाळण्यासाठी)
-def get_available_model():
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
-    req = urllib.request.Request(url, method="GET")
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-        models = [
-            m["name"].replace("models/", "")
-            for m in data.get("models", [])
-            if "generateContent" in m.get("supportedGenerationMethods", [])
-        ]
-        print("Available models:", models)
-        # प्राधान्याने flash मॉडेल निवडणे
-        for preferred in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]:
-            if preferred in models:
-                return preferred
-        for m in models:
-            if "flash" in m.lower() and "gemini" in m.lower():
-                return m
-        for m in models:
-            if "gemini" in m.lower():
-                return m
-        return "gemini-2.0-flash"
-
-MODEL_NAME = get_available_model()
-print(f"Using Gemini model: {MODEL_NAME}")
+# उपलब्ध मॉडेल्सची प्राधान्य यादी (तुमच्या लॉगनुसार)
+MODEL_PRIORITY = [
+    "gemini-flash-latest",
+    "gemini-3.5-flash",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+]
 
 # IST तारीख (UTC + 5:30)
 ist_now = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
@@ -54,26 +38,38 @@ LANGUAGES = {
 }
 
 def call_gemini(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_NAME}:generateContent?key={API_KEY}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseMimeType": "application/json",
-            "temperature": 0.7
+    last_error = None
+    for model_name in MODEL_PRIORITY:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={API_KEY}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "temperature": 0.7
+            }
         }
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        res_data = json.loads(resp.read().decode("utf-8"))
-        text = res_data["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                res_data = json.loads(resp.read().decode("utf-8"))
+                text = res_data["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text), model_name
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            last_error = f"{model_name} -> HTTP {e.code}: {err_body[:200]}"
+            continue
+        except Exception as e:
+            last_error = f"{model_name} -> {e}"
+            continue
+    raise RuntimeError(last_error)
 
 os.makedirs("data", exist_ok=True)
+saved_count = 0
 
 for code, (lang_name, instruction) in LANGUAGES.items():
     print(f"Generating {code} ({lang_name}) for {today_str}...")
@@ -116,9 +112,13 @@ Return ONLY a valid JSON object with these exact keys:
 }}
 """
     try:
-        data = call_gemini(prompt)
+        data, used_model = call_gemini(prompt)
         with open(f"data/{code}.json", "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
-        print(f"Saved data/{code}.json")
+        saved_count += 1
+        print(f"Saved data/{code}.json using {used_model}")
     except Exception as e:
         print(f"Error generating {code}: {e}")
+
+if saved_count == 0:
+    raise RuntimeError("No JSON files were generated!")
