@@ -1,0 +1,35 @@
+name: Daily Paripath Update
+
+on:
+  schedule:
+    # दररोज रात्री 11:30 UTC म्हणजेच भारतीय वेळेनुसार (IST) पहाटे 5:00 वाजता आपोआप चालेल
+    - cron: '30 23 * * *'
+  # हवे तेव्हा मॅन्युअली (Manually) रन करण्यासाठी
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate daily JSON files
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_data.py
+
+      - name: Commit and push updated JSON data
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/*.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update daily Paripath JSON" && git push)
