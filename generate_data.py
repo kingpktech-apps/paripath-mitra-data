@@ -8,15 +8,12 @@ API_KEY = os.environ.get("GEMINI_API_KEY")
 if not API_KEY:
     raise ValueError("GEMINI_API_KEY environment variable is missing!")
 
-# उपलब्ध मॉडेल्सची प्राधान्य यादी (तुमच्या लॉगनुसार)
+# उपलब्ध आणि नवीन मॉडेल्सची प्राधान्य यादी
 MODEL_PRIORITY = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-flash-lite-latest",
     "gemini-flash-latest",
-    "gemini-3.5-flash",
-    "gemini-3.6-flash",
-    "gemini-3.7-flash",
-    "gemini-3.8-flash",
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
 ]
 
 # IST तारीख (UTC + 5:30)
