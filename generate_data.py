@@ -8,6 +8,33 @@ API_KEY = os.environ.get("GEMINI_API_KEY")
 if not API_KEY:
     raise ValueError("GEMINI_API_KEY environment variable is missing!")
 
+# उपलब्ध असलेले Gemini मॉडेल आपोआप शोधणे (404 एरर टाळण्यासाठी)
+def get_available_model():
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
+    req = urllib.request.Request(url, method="GET")
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+        models = [
+            m["name"].replace("models/", "")
+            for m in data.get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", [])
+        ]
+        print("Available models:", models)
+        # प्राधान्याने flash मॉडेल निवडणे
+        for preferred in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]:
+            if preferred in models:
+                return preferred
+        for m in models:
+            if "flash" in m.lower() and "gemini" in m.lower():
+                return m
+        for m in models:
+            if "gemini" in m.lower():
+                return m
+        return "gemini-2.0-flash"
+
+MODEL_NAME = get_available_model()
+print(f"Using Gemini model: {MODEL_NAME}")
+
 # IST तारीख (UTC + 5:30)
 ist_now = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
 today_str = ist_now.strftime("%Y-%m-%d")
@@ -27,7 +54,7 @@ LANGUAGES = {
 }
 
 def call_gemini(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_NAME}:generateContent?key={API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
