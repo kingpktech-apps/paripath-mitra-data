@@ -6,86 +6,86 @@
     "tithi": "Purnima",
     "paksha": "Shukla Paksha",
     "nakshatra": "Mrigashira",
-    "sunrise": "06:55 AM",
-    "sunset": "06:00 PM"
+    "sunrise": "07:12 AM",
+    "sunset": "05:28 PM"
   },
   "onThisDay": [
     {
-      "year": "1942",
-      "event": "The first flight of the British Lancaster bomber aircraft took place."
+      "year": "1803",
+      "event": "The Louisiana Purchase was officially finalized, transferring territory from France to the United States."
     },
     {
-      "year": "1973",
-      "event": "Spanish Prime Minister Luis Carrero Blanco was assassinated in Madrid."
+      "year": "1990",
+      "event": "The World Wide Web (WWW) was first successfully tested by Tim Berners-Lee."
     }
   ],
   "news": {
     "local": [
-      "City municipal corporation launches a new winter tree plantation drive in public parks.",
-      "Local school students showcase innovative science models at the annual district science fair."
+      "City municipal corporation launches a new tree-planting drive in public parks.",
+      "Inter-school science exhibition begins today at the community center."
     ],
     "state": [
-      "State government announces free digital literacy workshops for rural high school students.",
-      "Major tourist festival begins today with traditional folk music and dance performances."
+      "State government announces free digital literacy workshops for rural youth.",
+      "Annual winter cultural festival kicks off with traditional folk performances."
     ],
     "national": [
-      "India successfully tests a new high-speed rail corridor signaling system.",
-      "National Youth Parliament festival registration opens for young leaders across the country."
+      "Indian Space Research Organisation announces dates for upcoming student satellite launch.",
+      "National mathematics day celebrations preparations begin across schools nationwide."
     ]
   },
   "quiz": [
     {
-      "question": "Which gas is most abundant in Earth's atmosphere?",
+      "question": "Which planet is known as the Red Planet?",
       "options": [
-        "Oxygen",
-        "Nitrogen",
-        "Carbon Dioxide",
-        "Hydrogen"
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
       ],
       "answerIndex": 1
     },
     {
-      "question": "What is the chemical symbol for Gold?",
+      "question": "Who wrote the famous adventure novel 'The Jungle Book'?",
       "options": [
-        "Ag",
-        "Fe",
-        "Au",
-        "Cu"
+        "Mark Twain",
+        "J.K. Rowling",
+        "Rudyard Kipling",
+        "Enid Blyton"
       ],
       "answerIndex": 2
     },
     {
-      "question": "Which is the longest river in the world?",
+      "question": "What is the standard unit of measuring temperature in the SI system?",
       "options": [
-        "Amazon River",
-        "Nile River",
-        "Yangtze River",
-        "Ganga River"
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Rankine"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   ],
   "vocab": [
     {
       "word": "Resilient",
       "meaning": "Able to withstand or recover quickly from difficult conditions.",
-      "example": "Despite facing many setbacks, the resilient athlete won the championship."
+      "example": "Despite facing many setbacks, the resilient team kept working hard."
     },
     {
-      "word": "Curious",
-      "meaning": "Eager to know or learn something.",
-      "example": "Curious students always ask thoughtful questions in the science laboratory."
+      "word": "Curiosity",
+      "meaning": "A strong desire to know or learn something.",
+      "example": "Her endless curiosity led her to spend hours reading in the library."
     }
   ],
   "proverb": {
     "text": "Actions speak louder than words.",
-    "meaning": "What you do is more important and reveals more about your character than what you say you will do."
+    "meaning": "What someone does is more important than what they say they will do."
   },
-  "healthTip": "Drink at least 6 to 8 glasses of water every day to keep your body hydrated and your brain sharp.",
-  "envTip": "Always turn off lights and fans when leaving a room to save valuable electricity.",
+  "healthTip": "Stay hydrated during the winter season by drinking lukewarm water throughout the day, and include seasonal citrus fruits in your diet to boost immunity.",
+  "envTip": "Switch off classroom lights and fans whenever you are the last person leaving to save electrical energy.",
   "story": {
     "title": "The Value of Patience",
-    "content": "A young boy kept watering a tiny seed every single day without seeing any change above the soil. His grandfather told him to keep going. After weeks of hard work and patience, a strong green shoot finally broke through the earth, growing tall and strong. The boy learned that great things take time and consistent effort.",
-    "moral": "Patience and perseverance always yield sweet rewards."
+    "content": "A young boy kept watering a tiny seed every single day without seeing any change above the soil. He grew frustrated and wanted to quit. His grandfather advised him to keep going. A week later, a vibrant green sprout broke through the earth overnight. The boy realized that great things take time and consistent effort, just like the roots hidden beneath the surface preparing for growth.",
+    "moral": "Patience and consistent effort always yield fruitful results."
   }
 }
