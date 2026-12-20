@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "language": "en",
+  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
+  "panchang": {
+    "tithi": "Purnima",
+    "paksha": "Shukla Paksha",
+    "nakshatra": "Mrigashira",
+    "sunrise": "06:55 AM",
+    "sunset": "06:00 PM"
+  },
+  "onThisDay": [
+    {
+      "year": "1942",
+      "event": "The first flight of the British Lancaster bomber aircraft took place."
+    },
+    {
+      "year": "1973",
+      "event": "Spanish Prime Minister Luis Carrero Blanco was assassinated in Madrid."
+    }
+  ],
+  "news": {
+    "local": [
+      "City municipal corporation launches a new winter tree plantation drive in public parks.",
+      "Local school students showcase innovative science models at the annual district science fair."
+    ],
+    "state": [
+      "State government announces free digital literacy workshops for rural high school students.",
+      "Major tourist festival begins today with traditional folk music and dance performances."
+    ],
+    "national": [
+      "India successfully tests a new high-speed rail corridor signaling system.",
+      "National Youth Parliament festival registration opens for young leaders across the country."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "Which gas is most abundant in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon Dioxide",
+        "Hydrogen"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "question": "What is the chemical symbol for Gold?",
+      "options": [
+        "Ag",
+        "Fe",
+        "Au",
+        "Cu"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "question": "Which is the longest river in the world?",
+      "options": [
+        "Amazon River",
+        "Nile River",
+        "Yangtze River",
+        "Ganga River"
+      ],
+      "answerIndex": 1
+    }
+  ],
+  "vocab": [
+    {
+      "word": "Resilient",
+      "meaning": "Able to withstand or recover quickly from difficult conditions.",
+      "example": "Despite facing many setbacks, the resilient athlete won the championship."
+    },
+    {
+      "word": "Curious",
+      "meaning": "Eager to know or learn something.",
+      "example": "Curious students always ask thoughtful questions in the science laboratory."
+    }
+  ],
+  "proverb": {
+    "text": "Actions speak louder than words.",
+    "meaning": "What you do is more important and reveals more about your character than what you say you will do."
+  },
+  "healthTip": "Drink at least 6 to 8 glasses of water every day to keep your body hydrated and your brain sharp.",
+  "envTip": "Always turn off lights and fans when leaving a room to save valuable electricity.",
+  "story": {
+    "title": "The Value of Patience",
+    "content": "A young boy kept watering a tiny seed every single day without seeing any change above the soil. His grandfather told him to keep going. After weeks of hard work and patience, a strong green shoot finally broke through the earth, growing tall and strong. The boy learned that great things take time and consistent effort.",
+    "moral": "Patience and perseverance always yield sweet rewards."
+  }
+}
