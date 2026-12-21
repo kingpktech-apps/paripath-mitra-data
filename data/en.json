@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "language": "en",
-  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
+  "thought": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today. - Malcolm X",
   "panchang": {
     "tithi": "Purnima",
     "paksha": "Shukla Paksha",
@@ -11,26 +11,26 @@
   },
   "onThisDay": [
     {
-      "year": "1803",
-      "event": "The Louisiana Purchase was officially finalized, transferring territory from France to the United States."
+      "year": "1898",
+      "event": "Physicists Pierre and Marie Curie discovered radium."
     },
     {
-      "year": "1990",
-      "event": "The World Wide Web (WWW) was first successfully tested by Tim Berners-Lee."
+      "year": "1937",
+      "event": "Snow White and the Seven Dwarfs, the first full-length cel animated feature film, premiered."
     }
   ],
   "news": {
     "local": [
-      "City municipal corporation launches a new tree-planting drive in public parks.",
-      "Inter-school science exhibition begins today at the community center."
+      "City schools announce special winter sports camps for the upcoming vacation.",
+      "Local municipality launches a new tree plantation drive in public parks."
     ],
     "state": [
-      "State government announces free digital literacy workshops for rural youth.",
-      "Annual winter cultural festival kicks off with traditional folk performances."
+      "State government introduces digital libraries in all district headquarters.",
+      "Annual state science exhibition begins with innovative projects by young students."
     ],
     "national": [
-      "Indian Space Research Organisation announces dates for upcoming student satellite launch.",
-      "National mathematics day celebrations preparations begin across schools nationwide."
+      "India successfully tests a new high-speed rail corridor signaling tech.",
+      "National mathematics day celebrations preparations kick off nationwide."
     ]
   },
   "quiz": [
@@ -45,22 +45,22 @@
       "answerIndex": 1
     },
     {
-      "question": "Who wrote the famous adventure novel 'The Jungle Book'?",
+      "question": "Who wrote the famous book 'The Jungle Book'?",
       "options": [
-        "Mark Twain",
         "J.K. Rowling",
+        "Ruskin Bond",
         "Rudyard Kipling",
         "Enid Blyton"
       ],
       "answerIndex": 2
     },
     {
-      "question": "What is the standard unit of measuring temperature in the SI system?",
+      "question": "What is the capital city of Australia?",
       "options": [
-        "Celsius",
-        "Fahrenheit",
-        "Kelvin",
-        "Rankine"
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
       ],
       "answerIndex": 2
     }
@@ -68,24 +68,24 @@
   "vocab": [
     {
       "word": "Resilient",
-      "meaning": "Able to withstand or recover quickly from difficult conditions.",
-      "example": "Despite facing many setbacks, the resilient team kept working hard."
+      "meaning": "Able to withstand or recover quickly from difficult conditions",
+      "example": "Despite many setbacks, the resilient team kept working hard."
     },
     {
-      "word": "Curiosity",
-      "meaning": "A strong desire to know or learn something.",
-      "example": "Her endless curiosity led her to spend hours reading in the library."
+      "word": "Curious",
+      "meaning": "Eager to know or learn something",
+      "example": "A curious mind always asks questions and reads new books."
     }
   ],
   "proverb": {
-    "text": "Actions speak louder than words.",
-    "meaning": "What someone does is more important than what they say they will do."
+    "text": "Where there is a will, there is a way.",
+    "meaning": "If you have the determination to achieve something, you will find a way to do it."
   },
-  "healthTip": "Stay hydrated during the winter season by drinking lukewarm water throughout the day, and include seasonal citrus fruits in your diet to boost immunity.",
-  "envTip": "Switch off classroom lights and fans whenever you are the last person leaving to save electrical energy.",
+  "healthTip": "Drink plenty of water throughout the day to keep your body hydrated and your mind active.",
+  "envTip": "Turn off lights and fans whenever you leave a room to save electricity.",
   "story": {
-    "title": "The Value of Patience",
-    "content": "A young boy kept watering a tiny seed every single day without seeing any change above the soil. He grew frustrated and wanted to quit. His grandfather advised him to keep going. A week later, a vibrant green sprout broke through the earth overnight. The boy realized that great things take time and consistent effort, just like the roots hidden beneath the surface preparing for growth.",
-    "moral": "Patience and consistent effort always yield fruitful results."
+    "title": "The Little Star's Light",
+    "content": "Once, a small star felt that its light was too dim to be noticed among the huge, bright planets and stars. A wise old moon told it, 'Just shine as brightly as you can where you are. Someone in the dark night below might need your light the most.' The little star tried its best, and a lost traveler found his way home because of its twinkling ray.",
+    "moral": "Every individual effort matters, no matter how small you think you are."
   }
 }
