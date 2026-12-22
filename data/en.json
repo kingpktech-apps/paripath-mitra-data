@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "language": "en",
-  "thought": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today. - Malcolm X",
+  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
   "panchang": {
-    "tithi": "Purnima",
+    "tithi": "Shukla Saptami",
     "paksha": "Shukla Paksha",
-    "nakshatra": "Mrigashira",
-    "sunrise": "07:12 AM",
-    "sunset": "05:28 PM"
+    "nakshatra": "Purva Bhadrapada",
+    "sunrise": "07:10 AM",
+    "sunset": "05:35 PM"
   },
   "onThisDay": [
     {
-      "year": "1898",
-      "event": "Physicists Pierre and Marie Curie discovered radium."
+      "year": "1851",
+      "event": "The first experimental freight train was operated in Roorkee, India."
     },
     {
-      "year": "1937",
-      "event": "Snow White and the Seven Dwarfs, the first full-length cel animated feature film, premiered."
+      "year": "1885",
+      "event": "Itaru Yamaguchi, pioneer of Japanese cinema, was born."
     }
   ],
   "news": {
     "local": [
-      "City schools announce special winter sports camps for the upcoming vacation.",
-      "Local municipality launches a new tree plantation drive in public parks."
+      "City schools announce special winter timing schedules starting this week.",
+      "Local municipal corporation organizes a cleanliness drive in public parks."
     ],
     "state": [
-      "State government introduces digital libraries in all district headquarters.",
-      "Annual state science exhibition begins with innovative projects by young students."
+      "State science exhibition showcases innovative renewable energy models by young students.",
+      "Annual cultural festival begins with folk dance performances by artists from various districts."
     ],
     "national": [
-      "India successfully tests a new high-speed rail corridor signaling tech.",
-      "National mathematics day celebrations preparations kick off nationwide."
+      "National Mathematics Day celebrations to be held tomorrow in honor of Srinivasa Ramanujan.",
+      "Indian Space Research Organisation (ISRO) announces upcoming satellite launch dates for the new year."
     ]
   },
   "quiz": [
     {
-      "question": "Which planet is known as the Red Planet?",
+      "question": "Who is famously known as the 'Human Computer' of India?",
       "options": [
-        "Venus",
-        "Mars",
-        "Jupiter",
-        "Saturn"
+        "A.P.J. Abdul Kalam",
+        "Shakuntala Devi",
+        "Srinivasa Ramanujan",
+        "C.V. Raman"
       ],
       "answerIndex": 1
     },
     {
-      "question": "Who wrote the famous book 'The Jungle Book'?",
+      "question": "Which of these is the largest mammal on Earth?",
       "options": [
-        "J.K. Rowling",
-        "Ruskin Bond",
-        "Rudyard Kipling",
-        "Enid Blyton"
+        "African Elephant",
+        "Blue Whale",
+        "Giraffe",
+        "Hippopotamus"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     },
     {
-      "question": "What is the capital city of Australia?",
+      "question": "What is the primary gas found in the Earth's atmosphere?",
       "options": [
-        "Sydney",
-        "Melbourne",
-        "Canberra",
-        "Perth"
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Hydrogen"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Resilient",
-      "meaning": "Able to withstand or recover quickly from difficult conditions",
-      "example": "Despite many setbacks, the resilient team kept working hard."
+      "word": "Resilience",
+      "meaning": "The capacity to recover quickly from difficulties; toughness.",
+      "example": "The plant showed great resilience by growing through the crack in the concrete."
     },
     {
       "word": "Curious",
-      "meaning": "Eager to know or learn something",
-      "example": "A curious mind always asks questions and reads new books."
+      "meaning": "Eager to know or learn something.",
+      "example": "Curious students always ask thoughtful questions in class."
     }
   ],
   "proverb": {
-    "text": "Where there is a will, there is a way.",
-    "meaning": "If you have the determination to achieve something, you will find a way to do it."
+    "text": "Slow and steady wins the race.",
+    "meaning": "Consistency and patience are more important in achieving success than rushing or acting impulsively."
   },
-  "healthTip": "Drink plenty of water throughout the day to keep your body hydrated and your mind active.",
-  "envTip": "Turn off lights and fans whenever you leave a room to save electricity.",
+  "healthTip": "Drink adequate water throughout the day to keep your brain active and stay hydrated, especially during winter mornings.",
+  "envTip": "Turn off lights and fans whenever you leave a classroom to save electricity and reduce energy waste.",
   "story": {
     "title": "The Little Star's Light",
-    "content": "Once, a small star felt that its light was too dim to be noticed among the huge, bright planets and stars. A wise old moon told it, 'Just shine as brightly as you can where you are. Someone in the dark night below might need your light the most.' The little star tried its best, and a lost traveler found his way home because of its twinkling ray.",
-    "moral": "Every individual effort matters, no matter how small you think you are."
+    "content": "Once, a tiny star high up in the sky felt that its light was too weak to make any difference in the vast universe. While the big stars shone brightly, the tiny star thought about hiding behind a cloud. A wise old moon noticed this and said, 'Dear star, the night is dark, and every single flicker counts. Without your light, a traveler down on Earth might lose their path.' Realizing its worth, the tiny star shone with all its might, guiding a lost bird safely to its nest.",
+    "moral": "Every individual is important, and no contribution is too small to make a positive impact."
   }
 }
