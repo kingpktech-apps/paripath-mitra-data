@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "language": "en",
-  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
+  "thought": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today. - Malcolm X",
   "panchang": {
-    "tithi": "Shukla Saptami",
+    "tithi": "Purnima",
     "paksha": "Shukla Paksha",
-    "nakshatra": "Purva Bhadrapada",
-    "sunrise": "07:10 AM",
-    "sunset": "05:35 PM"
+    "nakshatra": "Mrigashira",
+    "sunrise": "07:12 AM",
+    "sunset": "05:31 PM"
   },
   "onThisDay": [
     {
-      "year": "1851",
-      "event": "The first experimental freight train was operated in Roorkee, India."
+      "year": "1888",
+      "event": "Dutch painter Vincent van Gogh cut off part of his own left ear during a mental breakdown."
     },
     {
-      "year": "1885",
-      "event": "Itaru Yamaguchi, pioneer of Japanese cinema, was born."
+      "year": "1954",
+      "event": "The first successful human kidney transplant was performed by Dr. Joseph Murray and Dr. J. Hartwell Harrison."
     }
   ],
   "news": {
     "local": [
-      "City schools announce special winter timing schedules starting this week.",
-      "Local municipal corporation organizes a cleanliness drive in public parks."
+      "City municipal corporation launches a new tree plantation drive ahead of the winter season.",
+      "Local schools announce special winter sports coaching camps starting next week."
     ],
     "state": [
-      "State science exhibition showcases innovative renewable energy models by young students.",
-      "Annual cultural festival begins with folk dance performances by artists from various districts."
+      "State government inaugurates new digital libraries in 50 government high schools.",
+      "Annual state science fair kicks off with over 500 student projects on display."
     ],
     "national": [
-      "National Mathematics Day celebrations to be held tomorrow in honor of Srinivasa Ramanujan.",
-      "Indian Space Research Organisation (ISRO) announces upcoming satellite launch dates for the new year."
+      "Indian Space Research Organisation (ISRO) announces the launch schedule for upcoming scientific missions.",
+      "National Mathematics Day celebrations begin across schools to honor the birth anniversary of Srinivasa Ramanujan."
     ]
   },
   "quiz": [
     {
-      "question": "Who is famously known as the 'Human Computer' of India?",
+      "question": "Which planet is known as the Red Planet?",
       "options": [
-        "A.P.J. Abdul Kalam",
-        "Shakuntala Devi",
-        "Srinivasa Ramanujan",
-        "C.V. Raman"
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
       ],
       "answerIndex": 1
     },
     {
-      "question": "Which of these is the largest mammal on Earth?",
+      "question": "What is the chemical symbol for water?",
       "options": [
-        "African Elephant",
-        "Blue Whale",
-        "Giraffe",
-        "Hippopotamus"
+        "O2",
+        "CO2",
+        "H2O",
+        "NaCl"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
-      "question": "What is the primary gas found in the Earth's atmosphere?",
+      "question": "Who wrote the famous jungle adventure story 'The Jungle Book'?",
       "options": [
-        "Oxygen",
-        "Carbon Dioxide",
-        "Nitrogen",
-        "Hydrogen"
+        "J.K. Rowling",
+        "Ruskin Bond",
+        "Rudyard Kipling",
+        "Roald Dahl"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties; toughness.",
-      "example": "The plant showed great resilience by growing through the crack in the concrete."
+      "word": "Resilient",
+      "meaning": "able to withstand or recover quickly from difficult conditions",
+      "example": "Despite facing many setbacks, the resilient students kept working toward their goal."
     },
     {
-      "word": "Curious",
-      "meaning": "Eager to know or learn something.",
-      "example": "Curious students always ask thoughtful questions in class."
+      "word": "Curiosity",
+      "meaning": "a strong desire to know or learn something",
+      "example": "A healthy sense of curiosity helps scientists make amazing discoveries."
     }
   ],
   "proverb": {
-    "text": "Slow and steady wins the race.",
-    "meaning": "Consistency and patience are more important in achieving success than rushing or acting impulsively."
+    "text": "Where there's a will, there's a way.",
+    "meaning": "If you have the determination to do something, you will find a way to accomplish it, no matter how difficult it seems."
   },
-  "healthTip": "Drink adequate water throughout the day to keep your brain active and stay hydrated, especially during winter mornings.",
-  "envTip": "Turn off lights and fans whenever you leave a classroom to save electricity and reduce energy waste.",
+  "healthTip": "Drink plenty of water throughout the day, even in winter, to keep your body hydrated and your immune system strong.",
+  "envTip": "Turn off classroom lights and fans whenever you are the last one to leave the room to save precious electrical energy.",
   "story": {
     "title": "The Little Star's Light",
-    "content": "Once, a tiny star high up in the sky felt that its light was too weak to make any difference in the vast universe. While the big stars shone brightly, the tiny star thought about hiding behind a cloud. A wise old moon noticed this and said, 'Dear star, the night is dark, and every single flicker counts. Without your light, a traveler down on Earth might lose their path.' Realizing its worth, the tiny star shone with all its might, guiding a lost bird safely to its nest.",
-    "moral": "Every individual is important, and no contribution is too small to make a positive impact."
+    "content": "Once, in a vast galaxy, a tiny star felt too dim compared to the bright planets and glowing nebulae around it. It thought its light made no difference. A wise old comet told the little star, 'Just shine as brightly as you can where you are.' The little star did just that, and soon realized that without its tiny twinkle, a traveler lost in the night sky would have missed the path home.",
+    "moral": "Every small effort and every person matters, no matter how insignificant you might feel."
   }
 }
