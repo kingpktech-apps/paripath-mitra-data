@@ -1,36 +1,33 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "language": "en",
-  "thought": "The best way to spread Christmas cheer is singing loud for all to hear. - Buddy the Elf",
+  "thought": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today. - Malcolm X",
   "panchang": {
-    "tithi": "Shukla Paksha Dashami",
-    "paksha": "Shukla",
-    "nakshatra": "Revati",
-    "sunrise": "06:55 AM",
-    "sunset": "06:00 PM"
+    "tithi": "Purnima",
+    "paksha": "Shukla Paksha",
+    "nakshatra": "Mrigashira",
+    "sunrise": "07:12 AM",
+    "sunset": "05:35 PM"
   },
   "onThisDay": [
     {
-      "year": "1642",
-      "event": "Isaac Newton, the English scientist who formulated the laws of motion and gravitation, was born."
+      "year": "1898",
+      "event": "Marie and Pierre Curie announced the discovery of radium."
     },
     {
-      "year": "1991",
-      "event": "Mikhail Gorbachev resigned as the President of the Soviet Union, marking the formal end of the USSR."
+      "year": "2004",
+      "event": "A massive tsunami struck the coast of the Indian Ocean."
     }
   ],
   "news": {
     "local": [
-      "City schools organize Christmas carol competitions for students.",
-      "Local community centers host holiday food donation drives."
+      "City libraries announce extended winter holiday reading hours for students."
     ],
     "state": [
-      "State government announces winter break schedules for all primary schools.",
-      "New public park inaugurated in the capital city."
+      "New STEM labs to be established in government high schools starting next term."
     ],
     "national": [
-      "Nation celebrates Christmas with traditional prayers and festivities.",
-      "Indian Space Research Organization (ISRO) prepares for upcoming satellite launch."
+      "India successfully tests new eco-friendly public transport electric buses."
     ]
   },
   "quiz": [
@@ -45,37 +42,47 @@
       "answerIndex": 1
     },
     {
-      "question": "What is the capital city of Australia?",
+      "question": "What is the chemical symbol for water?",
       "options": [
-        "Sydney",
-        "Melbourne",
-        "Canberra",
-        "Perth"
+        "O2",
+        "H2O",
+        "CO2",
+        "NaCl"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "question": "Who wrote the famous book 'The Jungle Book'?",
+      "options": [
+        "J.K. Rowling",
+        "Mark Twain",
+        "Rudyard Kipling",
+        "Enid Blyton"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Festive",
-      "meaning": "Relating to or suitable for a festival or celebration.",
-      "example": "The town had a festive atmosphere during the Christmas season."
+      "word": "Resilience",
+      "meaning": "The capacity to recover quickly from difficulties.",
+      "example": "Her resilience helped her bounce back after failing the first test."
     },
     {
-      "word": "Benevolent",
-      "meaning": "Well-meaning and kindly.",
-      "example": "The benevolent donor provided books for all the students in the library."
+      "word": "Curious",
+      "meaning": "Eager to know or learn something.",
+      "example": "Curious students always ask great questions in class."
     }
   ],
   "proverb": {
-    "text": "Kindness is a language which the deaf can hear and the blind can see.",
-    "meaning": "Acts of kindness are universally understood and felt, regardless of one's ability to communicate."
+    "text": "Actions speak louder than words.",
+    "meaning": "What you do matters more than what you say you will do."
   },
-  "healthTip": "Stay hydrated even in winter; drink plenty of warm water and herbal teas to keep your body healthy.",
-  "envTip": "Avoid using single-use plastic decorations this holiday season; opt for paper, wood, or reusable ornaments instead.",
+  "healthTip": "Stay hydrated during the winter season by drinking lukewarm water throughout the day.",
+  "envTip": "Turn off classroom lights and fans when leaving the room to save energy.",
   "story": {
-    "title": "The Gift of Sharing",
-    "content": "A young boy named Leo had many toys, but he felt lonely. On Christmas morning, he decided to take his favorite toys to the park and share them with children who had none. He realized that the joy of seeing others smile was a much better gift than playing alone.",
-    "moral": "True happiness is found in sharing with others."
+    "title": "The Little Star's Light",
+    "content": "A small star in the vast galaxy felt that its tiny light made no difference to the dark night. The moon told it, 'Just shine as brightly as you can, right where you are.' The little star did just that, and soon it helped a lost traveler find their path home. Every single person's effort matters.",
+    "moral": "No contribution is too small when done with sincerity."
   }
 }
