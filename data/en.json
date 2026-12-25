@@ -1,91 +1,81 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "language": "en",
-  "thought": "Christmas is not a time nor a season, but a state of mind. To cherish peace and goodwill, to be full of mercy, is to have the real spirit of Christmas. - Calvin Coolidge",
+  "thought": "The best way to spread Christmas cheer is singing loud for all to hear. - Buddy the Elf",
   "panchang": {
-    "tithi": "Purnima",
-    "paksha": "Shukla Paksha",
-    "nakshatra": "Mrigashira",
-    "sunrise": "07:12 AM",
-    "sunset": "05:35 PM"
+    "tithi": "Shukla Paksha Dashami",
+    "paksha": "Shukla",
+    "nakshatra": "Revati",
+    "sunrise": "06:55 AM",
+    "sunset": "06:00 PM"
   },
   "onThisDay": [
     {
-      "year": "1818",
-      "event": "The Christmas carol 'Silent Night' was performed for the first time in the church of St. Nicholas in Oberndorf, Austria."
+      "year": "1642",
+      "event": "Isaac Newton, the English scientist who formulated the laws of motion and gravitation, was born."
     },
     {
-      "year": "1968",
-      "event": "The crew of Apollo 8 entered lunar orbit, becoming the first humans to orbit the Moon and reading from the Book of Genesis during a Christmas Eve broadcast."
+      "year": "1991",
+      "event": "Mikhail Gorbachev resigned as the President of the Soviet Union, marking the formal end of the USSR."
     }
   ],
   "news": {
     "local": [
-      "City schools announce special winter break activities and community outreach programs.",
-      "Local markets witness a festive rush for Christmas Eve celebrations."
+      "City schools organize Christmas carol competitions for students.",
+      "Local community centers host holiday food donation drives."
     ],
     "state": [
-      "State tourism department organizes winter carnivals and cultural showcases.",
-      "Special security arrangements put in place across major churches and public spaces."
+      "State government announces winter break schedules for all primary schools.",
+      "New public park inaugurated in the capital city."
     ],
     "national": [
-      "The nation celebrates Christmas Eve with joy, harmony, and festive fervor.",
-      "Indian railways introduce special holiday trains to manage the heavy winter rush."
+      "Nation celebrates Christmas with traditional prayers and festivities.",
+      "Indian Space Research Organization (ISRO) prepares for upcoming satellite launch."
     ]
   },
   "quiz": [
     {
-      "question": "Which famous Christmas carol was originally titled 'Stille Nacht, heilige Nacht'?",
+      "question": "Which planet is known as the Red Planet?",
       "options": [
-        "Jingle Bells",
-        "Silent Night",
-        "O Holy Night",
-        "Deck the Halls"
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
       ],
       "answerIndex": 1
     },
     {
-      "question": "In which country did the tradition of the Christmas tree originate?",
+      "question": "What is the capital city of Australia?",
       "options": [
-        "United States",
-        "Germany",
-        "United Kingdom",
-        "France"
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
       ],
-      "answerIndex": 1
-    },
-    {
-      "question": "What is the day after Christmas, celebrated as a holiday in many countries, commonly called?",
-      "options": [
-        "Black Friday",
-        "Boxing Day",
-        "New Year's Eve",
-        "Winter Solstice"
-      ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Mirth",
-      "meaning": "Amusement, especially as expressed in laughter",
-      "example": "The classroom was filled with mirth during the holiday talent show."
+      "word": "Festive",
+      "meaning": "Relating to or suitable for a festival or celebration.",
+      "example": "The town had a festive atmosphere during the Christmas season."
     },
     {
-      "word": "Benevolence",
-      "meaning": "The quality of being well meaning; kindness",
-      "example": "Her benevolence toward stray animals inspired the whole neighborhood."
+      "word": "Benevolent",
+      "meaning": "Well-meaning and kindly.",
+      "example": "The benevolent donor provided books for all the students in the library."
     }
   ],
   "proverb": {
     "text": "Kindness is a language which the deaf can hear and the blind can see.",
-    "meaning": "Genuine acts of kindness and love transcend all barriers and are understood by everyone."
+    "meaning": "Acts of kindness are universally understood and felt, regardless of one's ability to communicate."
   },
-  "healthTip": "Stay hydrated during the winter season by drinking lukewarm water throughout the day, and include seasonal citrus fruits in your diet to boost immunity.",
-  "envTip": "Choose eco-friendly gift wrapping materials like old newspapers, cloth bags, or recycled paper to reduce waste during the festive season.",
+  "healthTip": "Stay hydrated even in winter; drink plenty of warm water and herbal teas to keep your body healthy.",
+  "envTip": "Avoid using single-use plastic decorations this holiday season; opt for paper, wood, or reusable ornaments instead.",
   "story": {
     "title": "The Gift of Sharing",
-    "content": "On a chilly Christmas Eve, a young boy named Leo wanted a new bicycle more than anything. However, seeing a neighbor family struggling to keep warm, Leo decided to use his saved pocket money to buy them warm blankets and hot soup instead. Though he did not get his bicycle, the joy he saw on his neighbor's faces gave his heart a warmth far greater than any material gift could ever bring.",
-    "moral": "True happiness comes from sharing what we have with others and bringing joy into their lives."
+    "content": "A young boy named Leo had many toys, but he felt lonely. On Christmas morning, he decided to take his favorite toys to the park and share them with children who had none. He realized that the joy of seeing others smile was a much better gift than playing alone.",
+    "moral": "True happiness is found in sharing with others."
   }
 }
