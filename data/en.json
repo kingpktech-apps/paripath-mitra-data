@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "language": "en",
   "thought": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today. - Malcolm X",
   "panchang": {
@@ -7,27 +7,30 @@
     "paksha": "Shukla Paksha",
     "nakshatra": "Mrigashira",
     "sunrise": "07:12 AM",
-    "sunset": "05:35 PM"
+    "sunset": "05:38 PM"
   },
   "onThisDay": [
     {
-      "year": "1898",
-      "event": "Marie and Pierre Curie announced the discovery of radium."
+      "year": "1945",
+      "event": "The International Monetary Fund (IMF) was formally established with the signing of its articles of agreement by 29 nations."
     },
     {
-      "year": "2004",
-      "event": "A massive tsunami struck the coast of the Indian Ocean."
+      "year": "1911",
+      "event": "Jana Gana Mana, the national anthem of India, was first sung publicly at the Calcutta session of the Indian National Congress."
     }
   ],
   "news": {
     "local": [
-      "City libraries announce extended winter holiday reading hours for students."
+      "City schools announce special winter science workshops for students starting next week.",
+      "Local municipal corporation launches a new tree-plantation drive in public parks."
     ],
     "state": [
-      "New STEM labs to be established in government high schools starting next term."
+      "State government inaugurates new digital libraries in rural districts to boost education.",
+      "Annual state-level youth sports festival commences with participants from over 30 districts."
     ],
     "national": [
-      "India successfully tests new eco-friendly public transport electric buses."
+      "India successfully tests a new generation green energy grid system in the southern region.",
+      "National Science Exhibition showcases innovative tech models created by middle and high school students."
     ]
   },
   "quiz": [
@@ -42,47 +45,52 @@
       "answerIndex": 1
     },
     {
-      "question": "What is the chemical symbol for water?",
+      "question": "Who wrote the famous adventure novel 'Treasure Island'?",
       "options": [
-        "O2",
-        "H2O",
-        "CO2",
-        "NaCl"
+        "Mark Twain",
+        "Charles Dickens",
+        "Robert Louis Stevenson",
+        "J.K. Rowling"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
-      "question": "Who wrote the famous book 'The Jungle Book'?",
+      "question": "What is the standard SI unit of electric current?",
       "options": [
-        "J.K. Rowling",
-        "Mark Twain",
-        "Rudyard Kipling",
-        "Enid Blyton"
+        "Volt",
+        "Ohm",
+        "Ampere",
+        "Watt"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties.",
-      "example": "Her resilience helped her bounce back after failing the first test."
+      "word": "Resilient",
+      "meaning": "Able to withstand or recover quickly from difficult conditions.",
+      "example": "Despite facing many challenges, the resilient team won the championship."
     },
     {
-      "word": "Curious",
-      "meaning": "Eager to know or learn something.",
-      "example": "Curious students always ask great questions in class."
+      "word": "Curiosity",
+      "meaning": "A strong desire to know or learn something.",
+      "example": "Her endless curiosity led her to spend hours reading science books."
+    },
+    {
+      "word": "Diligent",
+      "meaning": "Having or showing care and conscientiousness in one's work or duties.",
+      "example": "A diligent student always completes homework on time and reviews notes regularly."
     }
   ],
   "proverb": {
-    "text": "Actions speak louder than words.",
-    "meaning": "What you do matters more than what you say you will do."
+    "text": "Many hands make light work.",
+    "meaning": "Tasks become much easier and are completed faster when people work together."
   },
-  "healthTip": "Stay hydrated during the winter season by drinking lukewarm water throughout the day.",
-  "envTip": "Turn off classroom lights and fans when leaving the room to save energy.",
+  "healthTip": "Stay hydrated during the winter season by drinking warm water regularly, which helps keep your immune system strong.",
+  "envTip": "Turn off classroom lights and fans whenever you are the last person leaving the room to save precious electrical energy.",
   "story": {
     "title": "The Little Star's Light",
-    "content": "A small star in the vast galaxy felt that its tiny light made no difference to the dark night. The moon told it, 'Just shine as brightly as you can, right where you are.' The little star did just that, and soon it helped a lost traveler find their path home. Every single person's effort matters.",
-    "moral": "No contribution is too small when done with sincerity."
+    "content": "Once, in a vast galaxy, a tiny star felt too small to make any difference in the night sky. While the big stars shone brightly, the little star hid behind a cloud. An old comet passed by and said, 'The night sky needs every single light, no matter how small, to guide travelers.' Realizing its worth, the little star shone with all its might, helping a lost sailor find his way home.",
+    "moral": "Every individual is important, and no contribution is too small to make a big difference."
   }
 }

@@ -1,74 +1,78 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "language": "ta",
-  "thought": "முயற்சி தன் மெய்வருத்த கூலி தரும். - திருவள்ளுவர்",
+  "thought": "முyandriye vetrriyin muthal padi. - thiruvalluvar",
   "panchang": {
-    "tithi": "துவாதசி",
-    "paksha": "கிருஷ்ண பட்சம்",
-    "nakshatra": "கிருத்திகை",
+    "tithi": "Thwadashi",
+    "paksha": "Shukla Paksha",
+    "nakshatra": "Karthigai",
     "sunrise": "06:55 AM",
     "sunset": "06:00 PM"
   },
   "onThisDay": [
     {
-      "year": "2004",
-      "event": "இந்தியப் பெருங்கடலில் ஆழிப்பேரலை (சுனாமி) தாக்கிய நாள்."
+      "year": "1911",
+      "event": "jana gana mana paadal muthal murai indhiya thesiya congress maanattil paadappattathu."
+    },
+    {
+      "year": "1571",
+      "event": "johannes kepler piranthar."
     }
   ],
   "news": {
     "local": [
-      "பள்ளிகளில் குளிர்கால விளையாட்டுப் போட்டிகள் விறுவிறுப்பாக நடைபெற்று வருகின்றன."
+      "paalli maanavarkalukkaana aanmeega matrum kalaaachaara potigal nadanthu mudinthana."
     ],
     "state": [
-      "தமிழ்நாட்டில் அனைத்து மாவட்ட நூலகங்களிலும் வாசகர் வட்டக் கூட்டங்கள் நடத்தப்படுகின்றன."
+      "thamizh naadu arasu palligalil puthiya noolagangal amaikkum thittam thuvakkappattathu."
     ],
     "national": [
-      "இந்தியாவின் அறிவியல் வளர்ச்சியைக் குறிக்கும் புதிய விண்வெளித் திட்டங்கள் அறிவிக்கப்பட்டுள்ளன."
+      "indhiya vinveli maiyam pudhiya sateliththai vetrrikaramaga vanathil payanaththi ullathu."
     ]
   },
   "quiz": [
     {
-      "question": "தமிழ்நாட்டின் மாநிலப் பறவை எது?",
+      "question": "indhiyin thesiya paravai ethu?",
       "options": [
-        "மயில்",
-        "மரகதப் புறா",
-        "குருவி",
-        "கிளி"
+        "mayil",
+        "pura",
+        "kili",
+        "kaakam"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
-      "question": "சூரிய குடும்பத்தில் மிகப்பெரிய கோள் எது?",
+      "question": "ulakaththin mikka periya kadal ethu?",
       "options": [
-        "செவ்வாய்",
-        "வியாழன்",
-        "சனி",
-        "புதன்"
+        "atcha maha samudram",
+        "pasiifik maha samudram",
+        "inthu maha samudram",
+        "aarktik kadal"
       ],
       "answerIndex": 1
     }
   ],
   "vocab": [
     {
-      "word": "Perseverance",
-      "meaning": "விடாமுயற்சி",
-      "example": "Perseverance is the key to success."
+      "word": "Curiosity",
+      "meaning": "aarval",
+      "example": "She has a great curiosity about science."
     },
     {
-      "word": "Curiosity",
-      "meaning": "ஆர்வம் அல்லது அறியும் ஆர்வம்",
-      "example": "Children have natural curiosity about nature."
+      "word": "Diligence",
+      "meaning": "perumuyarchi",
+      "example": "Success comes through diligence."
     }
   ],
   "proverb": {
-    "text": "உழைப்பே உயர்வு தரும்.",
-    "meaning": "சோம்பலை விட்டு உழைத்தால் வாழ்வில் நிச்சயமாக முன்னேறலாம்."
+    "text": "thinam thinnai perukkin panam seraathu, thinam padiththaal kalvi serum.",
+    "meaning": "naalthorum padiththu varum podhu kalvi valarndhu varum."
   },
-  "healthTip": "தினமும் காலையில் குறைந்தது முப்பது நிமிடங்கள் உடற்பயிற்சி செய்வது உடல் நலத்திற்கு மிகவும் நல்லது.",
-  "envTip": "பிளாஸ்டிக் பைகளுக்குப் பதிலாக துணிப்பைகளைப் பயன்படுத்தி சுற்றுப்புறத்தைச் தூய்மையாகப் பாதுகாப்போம்.",
+  "healthTip": "thinamum kaalaiyil kuraithathu padhinthu nimadangal odduvathu udalukku nallathu.",
+  "envTip": "neer veerayaththai thadukka kuzhaykalai moodi vaikkavum.",
   "story": {
-    "title": "முயலும் ஆமையும்",
-    "content": "ஒரு காட்டில் முயலும் ஆமையும் ஓட்டப் பந்தயத்தில் கலந்துகொண்டன. வேகமாக ஓடிய முயல் இடையில் தூங்கிவிட, மெதுவாக ஆனால் தொடர்ந்து நடந்த ஆமை வெற்றி பெற்றது.",
-    "moral": "விடாமுயற்சியும் தொடர்ச்சியான முயற்சியும் உடையவரே இறுதியில் வெற்றி பெறுவர்."
+    "title": "muyalum aamayamum",
+    "content": "orukaalil muyalum aamayamum pothiyil potti pottana. muyal vegamaga odi mundi sellak karuththi urangivittathu. aama nimidamamal thodarndhu nadanthu vetri petrathu.",
+    "moral": "muyarchiyum thodarndha muyatchiyumae vetrriyai tharum."
   }
 }
