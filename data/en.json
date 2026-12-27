@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "language": "en",
   "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
   "panchang": {
@@ -11,43 +11,43 @@
   },
   "onThisDay": [
     {
-      "year": "1911",
-      "event": "The Indian National Congress anthem 'Jana Gana Mana' was sung for the first time at the Calcutta session."
+      "year": "1885",
+      "event": "The Indian National Congress held its first session in Bombay."
     },
     {
-      "year": "1571",
-      "event": "Johannes Kepler, the famous German astronomer who discovered the laws of planetary motion, was born."
+      "year": "1937",
+      "event": "Indian classical musician and composer Pt. Ravi Shankar began his notable public performances."
     }
   ],
   "news": {
     "local": [
-      "Local schools launch a winter reading campaign to encourage students to read more books during holidays."
+      "Local schools launch a winter reading campaign to encourage library visits."
     ],
     "state": [
-      "State education board announces new interactive digital science labs for high school students."
+      "State science museums announce special interactive workshops for young students."
     ],
     "national": [
-      "ISRO announces upcoming youth outreach programs to inspire students in space science and astronomy."
+      "Indian scientists successfully complete preliminary tests for an upcoming student-led satellite mission."
     ]
   },
   "quiz": [
     {
-      "question": "Who wrote our national anthem 'Jana Gana Mana'?",
+      "question": "Which city is known as the Silicon Valley of India?",
       "options": [
-        "Bankim Chandra Chatterjee",
-        "Rabindranath Tagore",
-        "Mahatma Gandhi",
-        "Subhash Chandra Bose"
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai"
       ],
       "answerIndex": 1
     },
     {
-      "question": "Which planet is known as the Red Planet?",
+      "question": "What is the chemical symbol for Gold?",
       "options": [
-        "Venus",
-        "Jupiter",
-        "Mars",
-        "Saturn"
+        "Ag",
+        "Fe",
+        "Au",
+        "Cu"
       ],
       "answerIndex": 2
     }
@@ -55,19 +55,19 @@
   "vocab": [
     {
       "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties; toughness.",
+      "meaning": "The capacity to recover quickly from difficulties",
       "example": "His resilience helped him overcome every academic challenge."
     }
   ],
   "proverb": {
     "text": "Where there is a will, there is a way.",
-    "meaning": "If you have the determination to do something, you will find a way to achieve it."
+    "meaning": "If you are determined enough, you can find a way to achieve what you want, even if it is difficult."
   },
-  "healthTip": "Drink plenty of water throughout the day, even in winter, to stay hydrated and focused.",
-  "envTip": "Always turn off classroom lights and fans when leaving the room to save electricity.",
+  "healthTip": "Drink plenty of water throughout the day, even in winter, to stay focused and energized.",
+  "envTip": "Always turn off lights and fans when leaving the classroom to conserve electricity.",
   "story": {
-    "title": "The Value of Persistence",
-    "content": "A little sparrow wanted to cross a vast ocean. Other birds laughed at her, saying her wings were too small for such a massive journey. Undeterred, the sparrow flew a little distance every single day, resting on floating leaves when tired. Through steady and consistent effort, she finally reached the other side. Great achievements do not require giant leaps, just small, consistent steps.",
-    "moral": "Consistency and hard work can overcome any obstacle."
+    "title": "The Value of Patience",
+    "content": "A little boy named Leo planted a mango seed in his garden and watered it every single day. Days turned into weeks, and when nothing grew above the soil, he grew impatient. His grandfather smiled and told him that roots were growing deep underground to make the tree strong. Soon enough, a tiny green shoot appeared, proving that great things take time.",
+    "moral": "Patience and consistent effort always yield fruitful results."
   }
 }
