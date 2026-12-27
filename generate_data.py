@@ -1,121 +1,169 @@
-import os
-import json
 import datetime
-import urllib.request
+import json
+import os
+import re
+import time
 import urllib.error
+import urllib.request
 
-API_KEY = os.environ.get("GEMINI_API_KEY")
-if not API_KEY:
-    raise ValueError("GEMINI_API_KEY environment variable is missing!")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+if not GEMINI_API_KEY:
+    raise RuntimeError("GEMINI_API_KEY environment variable is not set!")
 
-# उपलब्ध आणि नवीन मॉडेल्सची प्राधान्य यादी
-MODEL_PRIORITY = [
+# Use gemini-3.5-flash-lite as primary model (with safe fallback)
+MODELS = [
     "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-    "gemini-flash-lite-latest",
-    "gemini-flash-latest",
+    "gemini-2.5-flash-lite",
 ]
 
-# IST तारीख (UTC + 5:30)
-ist_now = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
-today_str = ist_now.strftime("%Y-%m-%d")
-
 LANGUAGES = {
-    "mr": ("Marathi", "Standard respectful Marathi in Devanagari script"),
-    "hi": ("Hindi", "Standard respectful Hindi in Devanagari script"),
-    "en": ("English", "Clear student-friendly English"),
-    "mr-malvani": ("Malvani Dialect (Devanagari)", "Write ALL sections (thought, panchang, onThisDay, news, quiz, vocab meanings, proverb, healthTip, envTip, and story) in authentic Konkani/Malvani dialect (e.g., आसा, ना, करूचा, तुमका, आमका, सांगताय, झिला, चेडू, होय, नको, कशाक) in Devanagari script. Avoid standard Marathi sentences."),
-    "mr-varhadi": ("Varhadi Dialect (Devanagari)", "Write ALL sections (thought, panchang, onThisDay, news, quiz, vocab meanings, proverb, healthTip, envTip, and story) in authentic Vidarbha Varhadi dialect (e.g., हाय, आहे जी, केलं वं, समदं, लेकरं, इचार, माय, बा, लय, कसं काय, सांगत होतों) in Devanagari script. Avoid standard Marathi sentences."),
-    "mr-ahirani": ("Ahirani Dialect (Devanagari)", "Write ALL sections (thought, panchang, onThisDay, news, quiz, vocab meanings, proverb, healthTip, envTip, and story) in authentic Khandeshi Ahirani dialect (e.g., शे, आवस, कराले, मले, तुले, भाऊ, आईना, व्हयं, नको, काय, इचार, पोरं, लय) in Devanagari script. Avoid standard Marathi sentences."),
-    "gu": ("Gujarati", "100% pure Gujarati in Gujarati script. Zero Marathi words."),
-    "kn": ("Kannada", "100% pure Kannada in Kannada script. Zero Marathi words."),
-    "te": ("Telugu", "100% pure Telugu in Telugu script. Zero Marathi words."),
-    "ta": ("Tamil", "100% pure Tamil in Tamil script. Zero Marathi words."),
-    "bn": ("Bengali", "100% pure Bengali in Bengali script. Zero Marathi words.")
+    "mr": "Marathi",
+    "hi": "Hindi",
+    "en": "English",
+    "mr-malvani": "Malvani Dialect (Devanagari)",
+    "mr-varhadi": "Varhadi Dialect (Devanagari)",
+    "mr-ahirani": "Ahirani Dialect (Devanagari)",
+    "gu": "Gujarati",
+    "kn": "Kannada",
+    "te": "Telugu",
+    "ta": "Tamil",
+    "bn": "Bengali",
 }
 
-def call_gemini(prompt):
+OUTPUT_DIR = "data"
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+
+def extract_json(text: str) -> dict:
+    """Clean markdown fences and parse JSON safely."""
+    cleaned = text.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s*```$", "", cleaned)
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", cleaned, flags=re.DOTALL)
+        if match:
+            return json.loads(match.group(0))
+        raise
+
+
+def build_prompt(lang_code: str, lang_name: str, date_str: str) -> str:
+    return f"""
+Generate student-safe daily Indian school assembly (Paripath) content for date {date_str} strictly in {lang_name} (language code: {lang_code}).
+Respond ONLY with a valid JSON object matching this exact schema (no markdown, no explanation):
+{{
+  "date": "{date_str}",
+  "language": "{lang_code}",
+  "thought": "One inspiring thought of the day with author if known",
+  "panchang": {{
+    "tithi": "Tithi name",
+    "paksha": "Shukla or Krishna Paksha",
+    "nakshatra": "Nakshatra name",
+    "sunrise": "HH:MM AM",
+    "sunset": "HH:MM PM"
+  }},
+  "onThisDay": [
+    {{ "year": "YYYY", "event": "Important historical event on this date" }},
+    {{ "year": "YYYY", "event": "Another notable historical event" }}
+  ],
+  "news": {{
+    "local": ["One positive education/community news item"],
+    "state": ["One student-safe state news item"],
+    "national": ["One student-safe national/science/sports news item"]
+  }},
+  "quiz": [
+    {{
+      "question": "General knowledge question 1",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "answerIndex": 0
+    }},
+    {{
+      "question": "General knowledge question 2",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "answerIndex": 1
+    }}
+  ],
+  "vocab": [
+    {{
+      "word": "Useful English word",
+      "meaning": "Meaning in {lang_name}",
+      "example": "Simple example sentence"
+    }}
+  ],
+  "proverb": {{
+    "text": "Traditional proverb in {lang_name}",
+    "meaning": "Simple meaning in {lang_name}"
+  }},
+  "healthTip": "One practical daily health tip for school students",
+  "envTip": "One practical environment tip for school students",
+  "story": {{
+    "title": "Short moral story title",
+    "content": "Concise engaging moral story in 4-6 sentences for students",
+    "moral": "Clear moral takeaway"
+  }}
+}}
+""".strip()
+
+
+def call_gemini(prompt: str, lang_code: str) -> dict:
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.7,
+            "responseMimeType": "application/json",
+        },
+    }
+    data_bytes = json.dumps(payload).encode("utf-8")
+
     last_error = None
-    for model_name in MODEL_PRIORITY:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={API_KEY}"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "temperature": 0.7
-            }
-        }
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
         req = urllib.request.Request(
             url,
-            data=json.dumps(payload).encode("utf-8"),
+            data=data_bytes,
             headers={"Content-Type": "application/json"},
-            method="POST"
+            method="POST",
         )
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                res_data = json.loads(resp.read().decode("utf-8"))
-                text = res_data["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(text), model_name
+                body = json.loads(resp.read().decode("utf-8"))
+            text = body["candidates"][0]["content"]["parts"][0]["text"]
+            return extract_json(text)
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
-            last_error = f"{model_name} -> HTTP {e.code}: {err_body[:200]}"
-            continue
+            print(f"Error generating {lang_code}: {model} -> HTTP {e.code}: {err_body}")
+            last_error = f"HTTP {e.code}: {err_body}"
         except Exception as e:
-            last_error = f"{model_name} -> {e}"
-            continue
-    raise RuntimeError(last_error)
+            print(f"Error generating {lang_code}: {model} -> {e}")
+            last_error = str(e)
 
-os.makedirs("data", exist_ok=True)
-saved_count = 0
+    raise RuntimeError(f"All models failed for {lang_code}: {last_error}")
 
-for code, (lang_name, instruction) in LANGUAGES.items():
-    print(f"Generating {code} ({lang_name}) for {today_str}...")
-    prompt = f"""
-Generate a daily school morning assembly (Paripath) in JSON format for date {today_str} (IST).
-Language: {lang_name}.
-Strict Rule: {instruction}.
-Make the GK quiz questions, proverb, and vocabulary fresh, varied, and randomized for school students.
 
-Return ONLY a valid JSON object with these exact keys:
-{{
-  "date": "{today_str}",
-  "language": "{code}",
-  "thought": "Thought of the day with author",
-  "panchang": {{
-    "tithi": "...",
-    "paksha": "...",
-    "nakshatra": "...",
-    "sunrise": "06:55 AM",
-    "sunset": "06:00 PM"
-  }},
-  "onThisDay": [
-    {{"year": "...", "event": "..."}}
-  ],
-  "news": {{
-    "local": ["..."],
-    "state": ["..."],
-    "national": ["..."]
-  }},
-  "quiz": [
-    {{"question": "...", "options": ["A", "B", "C", "D"], "answerIndex": 0}}
-  ],
-  "vocab": [
-    {{"word": "English word", "meaning": "meaning in {lang_name}", "example": "English sentence"}}
-  ],
-  "proverb": {{"text": "...", "meaning": "..."}},
-  "healthTip": "...",
-  "envTip": "...",
-  "story": {{"title": "...", "content": "...", "moral": "..."}}
-}}
-"""
-    try:
-        data, used_model = call_gemini(prompt)
-        with open(f"data/{code}.json", "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-        saved_count += 1
-        print(f"Saved data/{code}.json using {used_model}")
-    except Exception as e:
-        print(f"Error generating {code}: {e}")
+def main():
+    ist_now = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
+    date_str = ist_now.strftime("%Y-%m-%d")
 
-if saved_count == 0:
-    raise RuntimeError("No JSON files were generated!")
+    generated_count = 0
+    for lang_code, lang_name in LANGUAGES.items():
+        print(f"Generating {lang_code} ({lang_name}) for {date_str}...")
+        try:
+            prompt = build_prompt(lang_code, lang_name, date_str)
+            result = call_gemini(prompt, lang_code)
+            out_path = os.path.join(OUTPUT_DIR, f"{lang_code}.json")
+            with open(out_path, "w", encoding="utf-8") as f:
+                json.dump(result, f, ensure_ascii=False, indent=2)
+            generated_count += 1
+            time.sleep(1.5)
+        except Exception as e:
+            print(f"Skipping {lang_code} due to error: {e}")
+
+    if generated_count == 0:
+        raise RuntimeError("No JSON files were generated!")
+
+    print(f"Successfully generated {generated_count}/{len(LANGUAGES)} JSON files for {date_str}.")
+
+
+if __name__ == "__main__":
+    main()
