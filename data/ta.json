@@ -1,53 +1,53 @@
 {
   "date": "2026-12-27",
   "language": "ta",
-  "thought": "முyandriye vetrriyin muthal padi. - thiruvalluvar",
+  "thought": "முயற்சி திருவினையாக்கும், முயற்றின்மை இன்மை புகுத்தி விடும். - திருவள்ளுவர்",
   "panchang": {
-    "tithi": "Thwadashi",
-    "paksha": "Shukla Paksha",
-    "nakshatra": "Karthigai",
-    "sunrise": "06:55 AM",
-    "sunset": "06:00 PM"
+    "tithi": "துவாதசி",
+    "paksha": "சுக்ல பட்சம்",
+    "nakshatra": "கார்த்திகை",
+    "sunrise": "06:35 AM",
+    "sunset": "05:45 PM"
   },
   "onThisDay": [
     {
       "year": "1911",
-      "event": "jana gana mana paadal muthal murai indhiya thesiya congress maanattil paadappattathu."
+      "event": "இந்திய தேசிய காங்கிரஸின் மாநாட்டில் 'ஜன கண மன' பாடல் முதன்முதலில் பாடப்பட்டது."
     },
     {
-      "year": "1571",
-      "event": "johannes kepler piranthar."
+      "year": "1945",
+      "event": "உலக வங்கி அதிகாரப்பூர்வமாக உருவாக்கப்பட்டது."
     }
   ],
   "news": {
     "local": [
-      "paalli maanavarkalukkaana aanmeega matrum kalaaachaara potigal nadanthu mudinthana."
+      "சென்னையில் உள்ள பள்ளி மாணவர்களுக்காக மாவட்ட அளவிலான அறிவியல் கண்காட்சி இன்று தொடங்குகிறது."
     ],
     "state": [
-      "thamizh naadu arasu palligalil puthiya noolagangal amaikkum thittam thuvakkappattathu."
+      "தமிழ்நாடு முழுவதும் உள்ள அரசுப் பள்ளிகளில் மாணவர்களின் வாசிப்பு திறனை மேம்படுத்த புதிய நூலக புத்தகம் வழங்கும் திட்டம் அறிமுகம் செய்யப்பட்டுள்ளது."
     ],
     "national": [
-      "indhiya vinveli maiyam pudhiya sateliththai vetrrikaramaga vanathil payanaththi ullathu."
+      "இந்திய விண்வெளி ஆராய்ச்சி நிறுவனமான இஸ்ரோ, புதிய மாணவர் விண்வெளி அறிவியல் திட்டத்தை அறிவித்துள்ளது."
     ]
   },
   "quiz": [
     {
-      "question": "indhiyin thesiya paravai ethu?",
+      "question": "தமிழ்நாட்டின் மாநிலப் பறவை எது?",
       "options": [
-        "mayil",
-        "pura",
-        "kili",
-        "kaakam"
+        "மயில்",
+        "மரங்கொத்தி",
+        "புவுள்",
+        "சிட்டுக்குருவி"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     },
     {
-      "question": "ulakaththin mikka periya kadal ethu?",
+      "question": "சூரிய குடும்பத்தில் மிகப்பெரிய கோள் எது?",
       "options": [
-        "atcha maha samudram",
-        "pasiifik maha samudram",
-        "inthu maha samudram",
-        "aarktik kadal"
+        "செவ்வாய்",
+        "வியாழன்",
+        "ச சனி",
+        "புதன்"
       ],
       "answerIndex": 1
     }
@@ -55,24 +55,19 @@
   "vocab": [
     {
       "word": "Curiosity",
-      "meaning": "aarval",
-      "example": "She has a great curiosity about science."
-    },
-    {
-      "word": "Diligence",
-      "meaning": "perumuyarchi",
-      "example": "Success comes through diligence."
+      "meaning": "ஆர்வம்",
+      "example": "Students should have curiosity to learn new things."
     }
   ],
   "proverb": {
-    "text": "thinam thinnai perukkin panam seraathu, thinam padiththaal kalvi serum.",
-    "meaning": "naalthorum padiththu varum podhu kalvi valarndhu varum."
+    "text": "தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக் கற்றனைத் தூறும் அறிவு.",
+    "meaning": "தோண்டத் தோண்ட மணற்கேணியில் நீர் ஊறும்; அதுபோலக் கற்கக் கற்க கல்வி அறிவு பெருகும்."
   },
-  "healthTip": "thinamum kaalaiyil kuraithathu padhinthu nimadangal odduvathu udalukku nallathu.",
-  "envTip": "neer veerayaththai thadukka kuzhaykalai moodi vaikkavum.",
+  "healthTip": "தினமும் காலையில் குறைந்தது 30 நிமிடங்கள் உடல் உழைப்பு அல்லது விளையாட்டுகளில் ஈடுபடுவது உடலை ஆரோக்கியமாக வைத்திருக்கும்.",
+  "envTip": "பிளாஸ்டிக் பைகளுக்கு பதிலாக துணிப்பைகளைப் பயன்படுத்துவதைப் பழக்கப்படுத்திக் கொள்ளுங்கள்.",
   "story": {
-    "title": "muyalum aamayamum",
-    "content": "orukaalil muyalum aamayamum pothiyil potti pottana. muyal vegamaga odi mundi sellak karuththi urangivittathu. aama nimidamamal thodarndhu nadanthu vetri petrathu.",
-    "moral": "muyarchiyum thodarndha muyatchiyumae vetrriyai tharum."
+    "title": "புத்திசாலி காகம்",
+    "content": "ஒரு காட்டில் தாகத்தால் தவித்த காகம் ஒன்று தண்ணீரைத் தேடி அலைந்தது. ஒரு பானையில் குறைந்த அளவு தண்ணீர் இருந்ததால் அதன் அலகிற்கு எட்டவில்லை. உடனே காகம் சிறிய கற்களைப் பொறுக்கிப் பானைக்குள் போட்டது. தண்ணீர் மட்டம் மேலே வந்ததும், காகம் தாகம் தீரத் தண்ணீர் குடித்தது.",
+    "moral": "முயற்சியும், புத்தி கூர்மையும் இருந்தால் எந்தக் கடினமான சூழ்நிலையையும் வெல்லலாம்."
   }
 }
