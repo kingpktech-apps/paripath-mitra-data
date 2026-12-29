@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "language": "en",
   "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
   "panchang": {
@@ -11,63 +11,63 @@
   },
   "onThisDay": [
     {
-      "year": "1885",
-      "event": "The Indian National Congress held its first session in Bombay."
+      "year": "1911",
+      "event": "The national anthem of India, 'Jana Gana Mana', was first sung publicly during the Calcutta Session of the Indian National Congress."
     },
     {
-      "year": "1937",
-      "event": "Indian classical musician and composer Pt. Ravi Shankar began his notable public performances."
+      "year": "1921",
+      "event": "Visva-Bharati University was founded by Nobel laureate Rabindranath Tagore at Santiniketan."
     }
   ],
   "news": {
     "local": [
-      "Local schools launch a winter reading campaign to encourage library visits."
+      "Local schools launch a winter reading campaign to encourage library visits during morning assembly hours."
     ],
     "state": [
-      "State science museums announce special interactive workshops for young students."
+      "State education board announces new interactive digital science modules for middle school students."
     ],
     "national": [
-      "Indian scientists successfully complete preliminary tests for an upcoming student-led satellite mission."
+      "Indian Space Research Organisation (ISRO) releases a special educational outreach program for young space enthusiasts."
     ]
   },
   "quiz": [
     {
-      "question": "Which city is known as the Silicon Valley of India?",
+      "question": "Who composed the national anthem of India?",
       "options": [
-        "Mumbai",
-        "Bengaluru",
-        "Hyderabad",
-        "Chennai"
+        "Bankim Chandra Chatterjee",
+        "Rabindranath Tagore",
+        "Mahatma Gandhi",
+        "Subhash Chandra Bose"
       ],
       "answerIndex": 1
     },
     {
-      "question": "What is the chemical symbol for Gold?",
+      "question": "Which Indian city is known as the 'Pink City'?",
       "options": [
-        "Ag",
-        "Fe",
-        "Au",
-        "Cu"
+        "Jodhpur",
+        "Udaipur",
+        "Jaipur",
+        "Bikaner"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties",
-      "example": "His resilience helped him overcome every academic challenge."
+      "word": "Diligent",
+      "meaning": "Showing care and hard work in one's work or duties",
+      "example": "She is a diligent student who completes her homework on time."
     }
   ],
   "proverb": {
     "text": "Where there is a will, there is a way.",
-    "meaning": "If you are determined enough, you can find a way to achieve what you want, even if it is difficult."
+    "meaning": "If you have the determination to do something, you will find a way to accomplish it."
   },
-  "healthTip": "Drink plenty of water throughout the day, even in winter, to stay focused and energized.",
-  "envTip": "Always turn off lights and fans when leaving the classroom to conserve electricity.",
+  "healthTip": "Drink adequate warm water throughout the day to keep yourself hydrated and healthy during the winter season.",
+  "envTip": "Turn off classroom lights and fans immediately when leaving the room to save electricity.",
   "story": {
-    "title": "The Value of Patience",
-    "content": "A little boy named Leo planted a mango seed in his garden and watered it every single day. Days turned into weeks, and when nothing grew above the soil, he grew impatient. His grandfather smiled and told him that roots were growing deep underground to make the tree strong. Soon enough, a tiny green shoot appeared, proving that great things take time.",
-    "moral": "Patience and consistent effort always yield fruitful results."
+    "title": "The Power of Practice",
+    "content": "A young archer was very proud of his skills and boasted about never missing a target. An old master took him to an orchard and placed a small coin on top of a basket of apples far away. The archer aimed and hit the coin cleanly on the first try. Instead of praising him, the master pulled out a tiny needle and placed it vertically in the ground. He asked the archer to hit the needle from the same distance, teaching him that learning never stops and mastery requires lifelong humility.",
+    "moral": "There is always room for improvement, no matter how good you think you are."
   }
 }
