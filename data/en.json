@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "language": "en",
   "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
   "panchang": {
@@ -7,67 +7,67 @@
     "paksha": "Shukla Paksha",
     "nakshatra": "Mrigashira",
     "sunrise": "07:12 AM",
-    "sunset": "05:35 PM"
+    "sunset": "05:38 PM"
   },
   "onThisDay": [
     {
-      "year": "1911",
-      "event": "The national anthem of India, 'Jana Gana Mana', was first sung publicly during the Calcutta Session of the Indian National Congress."
+      "year": "1879",
+      "event": "The first performance of Gilbert and Sullivan's comic opera The Pirates of Penzance took place in New York City."
     },
     {
-      "year": "1921",
-      "event": "Visva-Bharati University was founded by Nobel laureate Rabindranath Tagore at Santiniketan."
+      "year": "1922",
+      "event": "The Union of Soviet Socialist Republics (USSR) was established."
     }
   ],
   "news": {
     "local": [
-      "Local schools launch a winter reading campaign to encourage library visits during morning assembly hours."
+      "Local schools organize winter sports training camps for students during the vacation."
     ],
     "state": [
-      "State education board announces new interactive digital science modules for middle school students."
+      "State education board announces new digital learning initiatives for libraries."
     ],
     "national": [
-      "Indian Space Research Organisation (ISRO) releases a special educational outreach program for young space enthusiasts."
+      "ISRO successfully shares new educational outreach modules for young space enthusiasts."
     ]
   },
   "quiz": [
     {
-      "question": "Who composed the national anthem of India?",
+      "question": "Which planet is known as the Red Planet?",
       "options": [
-        "Bankim Chandra Chatterjee",
-        "Rabindranath Tagore",
-        "Mahatma Gandhi",
-        "Subhash Chandra Bose"
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
       ],
       "answerIndex": 1
     },
     {
-      "question": "Which Indian city is known as the 'Pink City'?",
+      "question": "What is the national currency of Japan?",
       "options": [
-        "Jodhpur",
-        "Udaipur",
-        "Jaipur",
-        "Bikaner"
+        "Yuan",
+        "Won",
+        "Yen",
+        "Ringgit"
       ],
       "answerIndex": 2
     }
   ],
   "vocab": [
     {
-      "word": "Diligent",
-      "meaning": "Showing care and hard work in one's work or duties",
-      "example": "She is a diligent student who completes her homework on time."
+      "word": "Resilience",
+      "meaning": "The capacity to recover quickly from difficulties",
+      "example": "Showing great resilience, the team bounced back after the initial setback."
     }
   ],
   "proverb": {
     "text": "Where there is a will, there is a way.",
     "meaning": "If you have the determination to do something, you will find a way to accomplish it."
   },
-  "healthTip": "Drink adequate warm water throughout the day to keep yourself hydrated and healthy during the winter season.",
-  "envTip": "Turn off classroom lights and fans immediately when leaving the room to save electricity.",
+  "healthTip": "Drink adequate water throughout the day, even in winter, to stay hydrated and keep your immune system strong.",
+  "envTip": "Turn off lights and fans when leaving a classroom to conserve electricity.",
   "story": {
-    "title": "The Power of Practice",
-    "content": "A young archer was very proud of his skills and boasted about never missing a target. An old master took him to an orchard and placed a small coin on top of a basket of apples far away. The archer aimed and hit the coin cleanly on the first try. Instead of praising him, the master pulled out a tiny needle and placed it vertically in the ground. He asked the archer to hit the needle from the same distance, teaching him that learning never stops and mastery requires lifelong humility.",
-    "moral": "There is always room for improvement, no matter how good you think you are."
+    "title": "The Value of Time",
+    "content": "A young boy named Rahul used to waste hours playing video games and delaying his studies. His grandfather noticed this and gifted him an hourglass, explaining that each grain of sand represents a moment that can never be recovered. Realizing the importance of time, Rahul started scheduling his day efficiently. He balanced his studies and hobbies, ultimately achieving great success. From that day on, he never wasted a single minute.",
+    "moral": "Time lost cannot be regained; use it wisely."
   }
 }
