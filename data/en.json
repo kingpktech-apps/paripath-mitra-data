@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "language": "en",
-  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
+  "thought": "Tomorrow is the first blank page of a 365-page book. Write a good one. - Brad Paisley",
   "panchang": {
     "tithi": "Purnima",
     "paksha": "Shukla Paksha",
@@ -11,23 +11,23 @@
   },
   "onThisDay": [
     {
-      "year": "1879",
-      "event": "The first performance of Gilbert and Sullivan's comic opera The Pirates of Penzance took place in New York City."
+      "year": "1600",
+      "event": "The British East India Company was granted a royal charter by Queen Elizabeth I."
     },
     {
-      "year": "1922",
-      "event": "The Union of Soviet Socialist Republics (USSR) was established."
+      "year": "1879",
+      "event": "Thomas Edison demonstrated his incandescent light bulb publicly for the first time."
     }
   ],
   "news": {
     "local": [
-      "Local schools organize winter sports training camps for students during the vacation."
+      "Local schools gear up for enthusiastic celebrations of the upcoming New Year with community service drives."
     ],
     "state": [
-      "State education board announces new digital learning initiatives for libraries."
+      "State libraries announce special winter reading challenges to encourage students during the holidays."
     ],
     "national": [
-      "ISRO successfully shares new educational outreach modules for young space enthusiasts."
+      "ISRO scientists wrap up a highly successful year of space exploration with preparations for upcoming missions in the new year."
     ]
   },
   "quiz": [
@@ -42,12 +42,12 @@
       "answerIndex": 1
     },
     {
-      "question": "What is the national currency of Japan?",
+      "question": "How many days are there in a leap year?",
       "options": [
-        "Yuan",
-        "Won",
-        "Yen",
-        "Ringgit"
+        "364",
+        "365",
+        "366",
+        "367"
       ],
       "answerIndex": 2
     }
@@ -55,19 +55,19 @@
   "vocab": [
     {
       "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties",
-      "example": "Showing great resilience, the team bounced back after the initial setback."
+      "meaning": "The capacity to recover quickly from difficulties; toughness.",
+      "example": "His resilience helped him bounce back after failing the exam."
     }
   ],
   "proverb": {
-    "text": "Where there is a will, there is a way.",
-    "meaning": "If you have the determination to do something, you will find a way to accomplish it."
+    "text": "As you make your bed, so you must lie on it.",
+    "meaning": "You must accept the results of your own actions."
   },
-  "healthTip": "Drink adequate water throughout the day, even in winter, to stay hydrated and keep your immune system strong.",
-  "envTip": "Turn off lights and fans when leaving a classroom to conserve electricity.",
+  "healthTip": "Stay hydrated and drink plenty of water even during the cold winter days to keep your immune system strong.",
+  "envTip": "Reflect on your plastic usage this past year and pledge to carry a reusable cloth bag and water bottle in the coming year.",
   "story": {
-    "title": "The Value of Time",
-    "content": "A young boy named Rahul used to waste hours playing video games and delaying his studies. His grandfather noticed this and gifted him an hourglass, explaining that each grain of sand represents a moment that can never be recovered. Realizing the importance of time, Rahul started scheduling his day efficiently. He balanced his studies and hobbies, ultimately achieving great success. From that day on, he never wasted a single minute.",
-    "moral": "Time lost cannot be regained; use it wisely."
+    "title": "The Last Leaf of the Year",
+    "content": "On the very last day of December, a little sparrow worried that the old tree looked too bare and cold without its leaves. Another wise bird reminded her that winter is just a time of rest before the vibrant blossoms of spring arrive. The little sparrow understood that endings are often just quiet beginnings in disguise. She chirped a cheerful song to welcome the approaching sunset and the promise of a new dawn.",
+    "moral": "Every ending prepares the way for a fresh and hopeful new beginning."
   }
 }
