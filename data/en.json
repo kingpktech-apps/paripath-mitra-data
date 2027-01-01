@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "language": "en",
-  "thought": "Tomorrow is the first blank page of a 365-page book. Write a good one. - Brad Paisley",
+  "thought": "Your time is limited, so don't waste it living someone else's life. - Steve Jobs",
   "panchang": {
     "tithi": "Purnima",
     "paksha": "Shukla Paksha",
     "nakshatra": "Mrigashira",
-    "sunrise": "07:12 AM",
+    "sunrise": "07:14 AM",
     "sunset": "05:38 PM"
   },
   "onThisDay": [
     {
-      "year": "1600",
-      "event": "The British East India Company was granted a royal charter by Queen Elizabeth I."
+      "year": "1992",
+      "event": "India and Pakistan exchange lists of their nuclear installations and facilities under a new pact."
     },
     {
-      "year": "1879",
-      "event": "Thomas Edison demonstrated his incandescent light bulb publicly for the first time."
+      "year": "1862",
+      "event": "The Indian Penal Code came into force throughout British India."
     }
   ],
   "news": {
     "local": [
-      "Local schools gear up for enthusiastic celebrations of the upcoming New Year with community service drives."
+      "City schools launch a grand New Year cleanliness drive involving student volunteers."
     ],
     "state": [
-      "State libraries announce special winter reading challenges to encourage students during the holidays."
+      "State education department introduces new digital libraries in government secondary schools."
     ],
     "national": [
-      "ISRO scientists wrap up a highly successful year of space exploration with preparations for upcoming missions in the new year."
+      "ISRO begins the new year with ambitious plans for upcoming satellite launches."
     ]
   },
   "quiz": [
     {
-      "question": "Which planet is known as the Red Planet?",
+      "question": "Which month always begins on the same day of the week as January in a non-leap year?",
       "options": [
-        "Venus",
-        "Mars",
-        "Jupiter",
-        "Saturn"
+        "October",
+        "May",
+        "February",
+        "July"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
-      "question": "How many days are there in a leap year?",
+      "question": "What is the national river of India?",
       "options": [
-        "364",
-        "365",
-        "366",
-        "367"
+        "Yamuna",
+        "Ganga",
+        "Brahmaputra",
+        "Godavari"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   ],
   "vocab": [
     {
-      "word": "Resilience",
-      "meaning": "The capacity to recover quickly from difficulties; toughness.",
-      "example": "His resilience helped him bounce back after failing the exam."
+      "word": "Resolution",
+      "meaning": "A firm decision to do or not to do something",
+      "example": "My New Year resolution is to read one book every month."
     }
   ],
   "proverb": {
-    "text": "As you make your bed, so you must lie on it.",
-    "meaning": "You must accept the results of your own actions."
+    "text": "New year, new start, new strength.",
+    "meaning": "Every fresh beginning gives us an opportunity to improve ourselves and achieve our goals."
   },
-  "healthTip": "Stay hydrated and drink plenty of water even during the cold winter days to keep your immune system strong.",
-  "envTip": "Reflect on your plastic usage this past year and pledge to carry a reusable cloth bag and water bottle in the coming year.",
+  "healthTip": "Start your morning with a glass of warm water and some light stretching to keep your body active.",
+  "envTip": "Plant a sapling or gift a potted plant to someone to welcome the new year sustainably.",
   "story": {
-    "title": "The Last Leaf of the Year",
-    "content": "On the very last day of December, a little sparrow worried that the old tree looked too bare and cold without its leaves. Another wise bird reminded her that winter is just a time of rest before the vibrant blossoms of spring arrive. The little sparrow understood that endings are often just quiet beginnings in disguise. She chirped a cheerful song to welcome the approaching sunset and the promise of a new dawn.",
-    "moral": "Every ending prepares the way for a fresh and hopeful new beginning."
+    "title": "The Blank Notebook",
+    "content": "On the first day of the year, a teacher gifted each of her students a brand new, completely blank notebook. She smiled and said, 'This book has 365 blank pages. You are the author of this year, and you get to decide what story it will tell.' A young boy named Leo looked at his clean pages and resolved to fill them with hard work, kindness, and wonderful drawings. By the end of the year, his book was full of accomplishments and happy memories because he wrote in it every single day with purpose.",
+    "moral": "Every new day is a fresh page; make sure to write a positive story on it."
   }
 }
