@@ -1,73 +1,73 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "language": "en",
-  "thought": "Your time is limited, so don't waste it living someone else's life. - Steve Jobs",
+  "thought": "Education is the most powerful weapon which you can use to change the world. - Nelson Mandela",
   "panchang": {
-    "tithi": "Purnima",
+    "tithi": "Saptami",
     "paksha": "Shukla Paksha",
-    "nakshatra": "Mrigashira",
+    "nakshatra": "Uttara Bhadrapada",
     "sunrise": "07:14 AM",
-    "sunset": "05:38 PM"
+    "sunset": "05:40 PM"
   },
   "onThisDay": [
     {
-      "year": "1992",
-      "event": "India and Pakistan exchange lists of their nuclear installations and facilities under a new pact."
+      "year": "1920",
+      "event": "Indian mathematician Srinivasa Ramanujan tragically passed away, leaving behind a monumental legacy in number theory."
     },
     {
-      "year": "1862",
-      "event": "The Indian Penal Code came into force throughout British India."
+      "year": "1971",
+      "event": "A major fire tragedy at Ibrox stadium in Glasgow led to vital modern stadium safety regulations worldwide."
     }
   ],
   "news": {
     "local": [
-      "City schools launch a grand New Year cleanliness drive involving student volunteers."
+      "Local schools successfully resume physical classes with exciting new winter activity clubs for students."
     ],
     "state": [
-      "State education department introduces new digital libraries in government secondary schools."
+      "State education department launches a digital literacy campaign across rural public schools."
     ],
     "national": [
-      "ISRO begins the new year with ambitious plans for upcoming satellite launches."
+      "ISRO announces plans for upcoming student satellite projects to encourage young space enthusiasts."
     ]
   },
   "quiz": [
     {
-      "question": "Which month always begins on the same day of the week as January in a non-leap year?",
+      "question": "Which planet is known as the Red Planet?",
       "options": [
-        "October",
-        "May",
-        "February",
-        "July"
-      ],
-      "answerIndex": 0
-    },
-    {
-      "question": "What is the national river of India?",
-      "options": [
-        "Yamuna",
-        "Ganga",
-        "Brahmaputra",
-        "Godavari"
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
       ],
       "answerIndex": 1
+    },
+    {
+      "question": "Who is known as the Missile Man of India?",
+      "options": [
+        "Dr. A.P.J. Abdul Kalam",
+        "Homi J. Bhabha",
+        "Vikram Sarabhai",
+        "C.V. Raman"
+      ],
+      "answerIndex": 0
     }
   ],
   "vocab": [
     {
-      "word": "Resolution",
-      "meaning": "A firm decision to do or not to do something",
-      "example": "My New Year resolution is to read one book every month."
+      "word": "Resilience",
+      "meaning": "The capacity to recover quickly from difficulties",
+      "example": "Showing great resilience, the team bounced back after the initial setback."
     }
   ],
   "proverb": {
-    "text": "New year, new start, new strength.",
-    "meaning": "Every fresh beginning gives us an opportunity to improve ourselves and achieve our goals."
+    "text": "Where there is a will, there is a way.",
+    "meaning": "If you have the determination to do something, you will find a way to accomplish it."
   },
-  "healthTip": "Start your morning with a glass of warm water and some light stretching to keep your body active.",
-  "envTip": "Plant a sapling or gift a potted plant to someone to welcome the new year sustainably.",
+  "healthTip": "Drink adequate water throughout the day, even during winter, to keep your body hydrated and active.",
+  "envTip": "Always turn off lights and fans when leaving a classroom to conserve electricity.",
   "story": {
-    "title": "The Blank Notebook",
-    "content": "On the first day of the year, a teacher gifted each of her students a brand new, completely blank notebook. She smiled and said, 'This book has 365 blank pages. You are the author of this year, and you get to decide what story it will tell.' A young boy named Leo looked at his clean pages and resolved to fill them with hard work, kindness, and wonderful drawings. By the end of the year, his book was full of accomplishments and happy memories because he wrote in it every single day with purpose.",
-    "moral": "Every new day is a fresh page; make sure to write a positive story on it."
+    "title": "The Pencil's Lesson",
+    "content": "A young student watched his grandfather write a letter and asked if he was writing a story about them. The grandfather stopped, smiled, and explained that the pencil he was using was special because of five important qualities. First, it can do great things only if it allows itself to be held in someone's hand. Second, it must occasionally undergo the pain of being sharpened, which makes it better. Third, it has the ability to erase any mistake it makes. Fourth, its most important part is what is inside, not the wooden outside. And fifth, it leaves a mark on every surface it is used upon.",
+    "moral": "Always remember that your inner character matters most, and every mistake is a chance to improve."
   }
 }
